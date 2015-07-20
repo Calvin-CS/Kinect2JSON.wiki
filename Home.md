@@ -7,4 +7,4 @@ Server app: https://github.com/visor841/Kinect-in-Scratch/commit/9c9766182bf0bb1
 Scratch extension: https://github.com/visor841/Kinect2Scratch/commit/a70b212b19c3e65ff72abe42577bce1f39ae880d  
 May need to download and host yourself.
 
-Use http://visor841.github.io/Kinect2Scratch/Kinect2Scratch.js in ScratchX (latest)
+http://visor841.github.io/Kinect2Scratch/Kinect2Scratch.js is hosted, and probably won't break backwards compatibility for a while.
