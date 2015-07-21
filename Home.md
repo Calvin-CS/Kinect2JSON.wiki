@@ -1,6 +1,6 @@
 Welcome to the Kinect-in-Scratch wiki!
 
-1st stable build (one body, no depth, no hand positions, before server overhaul):
+v1.0 (one body, no depth, no hand positions, before server overhaul):
 
 Server app: https://github.com/visor841/Kinect-in-Scratch/commit/9c9766182bf0bb1a2a87626da2fbc2e9d94bdcd1
 
