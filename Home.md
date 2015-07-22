@@ -5,8 +5,7 @@ http://visor841.github.io/Kinect2Scratch/Kinect2Scratch.js is hosted online, but
 
 The server app should contain an exe, which you can run from anywhere.
 
-The Kinect 2.0 and the Kinect 2.0 SDK are required (only run on Windows 8 and above).
-Untested on Windows 10.
+The Kinect 2.0 and the Kinect 2.0 SDK are required (only run on Windows 8 and above). Untested on Windows 10.
 
 v1.0 (one body, no depth, no hand positions, before server overhaul):
 
