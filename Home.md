@@ -3,6 +3,11 @@ Welcome to the Kinect-in-Scratch wiki!
 The scratch extension must currently be hosted online. Below I give files to download and host your self.
 http://visor841.github.io/Kinect2Scratch/Kinect2Scratch.js is hosted online, but is updated, but probably won't break backwards compatibility for a while.
 
+The server app should contain an exe, which you can run from anywhere.
+
+The Kinect 2.0 and the Kinect 2.0 SDK are required (only run on Windows 8 and above).
+Untested on Windows 10.
+
 v1.0 (one body, no depth, no hand positions, before server overhaul):
 
 Server app: https://github.com/visor841/Kinect-in-Scratch/commit/9c9766182bf0bb1a2a87626da2fbc2e9d94bdcd1
