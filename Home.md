@@ -1,10 +1,15 @@
 Welcome to the Kinect-in-Scratch wiki!
 
+The scratch extension must currently be hosted online. Below I give files to download and host your self.
+http://visor841.github.io/Kinect2Scratch/Kinect2Scratch.js is hosted online, but is updated, but probably won't break backwards compatibility for a while.
+
 v1.0 (one body, no depth, no hand positions, before server overhaul):
 
 Server app: https://github.com/visor841/Kinect-in-Scratch/commit/9c9766182bf0bb1a2a87626da2fbc2e9d94bdcd1
 
-Scratch extension: https://github.com/visor841/Kinect2Scratch/commit/3ba464f8306589fe5b71515a1f9a47900af979ef  
-May need to download and host yourself.
+Scratch extension: https://github.com/visor841/Kinect2Scratch/commit/3ba464f8306589fe5b71515a1f9a47900af979ef
 
-http://visor841.github.io/Kinect2Scratch/Kinect2Scratch.js is hosted, but is updated, but probably won't break backwards compatibility for a while.
+v1.1 Finished server overhaul, added support for 2 bodies
+
+Both files here:
+https://github.com/visor841/Kinect-in-Scratch/tree/9f03645d0272d9e20184fa165ca8f15963c0034a
