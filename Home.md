@@ -6,6 +6,7 @@ http://visor841.github.io/Kinect2Scratch/Kinect2Scratch.js is hosted online, but
 The server app should contain an exe, which you can run from anywhere.
 
 The Kinect 2.0 and the Kinect 2.0 SDK are required (The 2.0 SDK requires Windows 8 and above). Untested on Windows 10.
+https://www.microsoft.com/en-us/download/details.aspx?id=44561
 
 v1.3 New menu system
 https://github.com/visor841/Kinect-in-Scratch/tree/c3181d43219baa6565a2b445e56096540f640077
