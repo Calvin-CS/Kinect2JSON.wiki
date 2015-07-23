@@ -7,19 +7,19 @@ The server app should contain an exe, which you can run from anywhere.
 
 The Kinect 2.0 and the Kinect 2.0 SDK are required (The 2.0 SDK requires Windows 8 and above). Untested on Windows 10.
 
-v1.0 (one body, no depth, no hand positions, before server overhaul):
+v1.3 New menu system
+https://github.com/visor841/Kinect-in-Scratch/tree/c3181d43219baa6565a2b445e56096540f640077
 
-Server app: https://github.com/visor841/Kinect-in-Scratch/commit/9c9766182bf0bb1a2a87626da2fbc2e9d94bdcd1
-
-Scratch extension: https://github.com/visor841/Kinect2Scratch/commit/3ba464f8306589fe5b71515a1f9a47900af979ef
+v1.2 Added support for handstates:  
+https://github.com/visor841/Kinect-in-Scratch/tree/cd5369ef8589012e0e53d9b44ef9cbad9a8154c6
 
 v1.1 Finished server overhaul, added support for 2 bodies
 
 Both files here:
 https://github.com/visor841/Kinect-in-Scratch/tree/9f03645d0272d9e20184fa165ca8f15963c0034a
 
-v1.2 Added support for handstates:  
-https://github.com/visor841/Kinect-in-Scratch/tree/cd5369ef8589012e0e53d9b44ef9cbad9a8154c6
+v1.0 (one body, no depth, no hand positions, before server overhaul):
 
-v1.3 New menu system
-https://github.com/visor841/Kinect-in-Scratch/commit/c3181d43219baa6565a2b445e56096540f640077
+Server app: https://github.com/visor841/Kinect-in-Scratch/commit/9c9766182bf0bb1a2a87626da2fbc2e9d94bdcd1
+
+Scratch extension: https://github.com/visor841/Kinect2Scratch/commit/3ba464f8306589fe5b71515a1f9a47900af979ef
