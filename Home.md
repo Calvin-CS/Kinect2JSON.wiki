@@ -18,6 +18,5 @@ v1.1 Finished server overhaul, added support for 2 bodies
 Both files here:
 https://github.com/visor841/Kinect-in-Scratch/tree/9f03645d0272d9e20184fa165ca8f15963c0034a
 
-v1.2 Added support for handstates
-
+v1.2 Added support for handstates  
 https://github.com/visor841/Kinect-in-Scratch/tree/cd5369ef8589012e0e53d9b44ef9cbad9a8154c6
