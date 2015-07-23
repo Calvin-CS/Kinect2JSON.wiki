@@ -20,3 +20,6 @@ https://github.com/visor841/Kinect-in-Scratch/tree/9f03645d0272d9e20184fa165ca8f
 
 v1.2 Added support for handstates:  
 https://github.com/visor841/Kinect-in-Scratch/tree/cd5369ef8589012e0e53d9b44ef9cbad9a8154c6
+
+v1.3 New menu system
+https://github.com/visor841/Kinect-in-Scratch/commit/c3181d43219baa6565a2b445e56096540f640077
