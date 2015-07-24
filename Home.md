@@ -9,7 +9,7 @@ The Kinect 2.0 and the Kinect 2.0 SDK are required (The 2.0 SDK requires Windows
 https://www.microsoft.com/en-us/download/details.aspx?id=44561
 
 v1.3 New menu system
-https://github.com/visor841/Kinect-in-Scratch/tree/c3181d43219baa6565a2b445e56096540f640077
+https://github.com/visor841/Kinect-in-Scratch/tree/feb95312e3358927e70f0e0b9010c70a411c9ed4
 
 v1.2 Added support for handstates:  
 https://github.com/visor841/Kinect-in-Scratch/tree/cd5369ef8589012e0e53d9b44ef9cbad9a8154c6
