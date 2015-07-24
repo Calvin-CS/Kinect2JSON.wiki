@@ -8,7 +8,7 @@ The server app should contain an exe, which you can run from anywhere.
 The Kinect 2.0 and the Kinect 2.0 SDK are required (The 2.0 SDK requires Windows 8 and above). Untested on Windows 10.
 https://www.microsoft.com/en-us/download/details.aspx?id=44561
 
-v1.3 New menu system  
+v1.3 New menu system and depth  
 https://github.com/visor841/Kinect-in-Scratch/tree/feb95312e3358927e70f0e0b9010c70a411c9ed4
 
 v1.2 Added support for handstates:  
