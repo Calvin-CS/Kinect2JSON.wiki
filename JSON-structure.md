@@ -1,6 +1,8 @@
 This page details the JSON that Kinect2JSON outputs.
 
-When no bodies are detected, the JSON looks like this: {"bodies":[]}
+When no bodies are detected, the JSON looks like this: {"bodies":[]}  
+Kinect2JSON only outputs connected bodies.
+
 
 
 
