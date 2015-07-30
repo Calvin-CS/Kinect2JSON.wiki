@@ -1,7 +1,8 @@
 This page details the JSON that Kinect2JSON outputs.
 
 
-Javascript Example:
+
+###Javascript Example:
 Initializing a variable
 
     var jsonObject = null;
