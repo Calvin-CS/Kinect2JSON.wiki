@@ -10,18 +10,18 @@ https://www.microsoft.com/en-us/download/details.aspx?id=44561
 
 v1.4+ in actual releases
 
-v1.3 New menu system and depth  
+v0.3 New menu system and depth  
 https://github.com/visor841/Kinect-in-Scratch/tree/feb95312e3358927e70f0e0b9010c70a411c9ed4
 
-v1.2 Added support for handstates:  
+v0.2 Added support for handstates:  
 https://github.com/visor841/Kinect-in-Scratch/tree/cd5369ef8589012e0e53d9b44ef9cbad9a8154c6
 
-v1.1 Finished server overhaul, added support for 2 bodies
+v0.1 Finished server overhaul, added support for 2 bodies
 
 Both files here:
 https://github.com/visor841/Kinect-in-Scratch/tree/9f03645d0272d9e20184fa165ca8f15963c0034a
 
-v1.0 (one body, no depth, no hand positions, before server overhaul):
+v0.0 (one body, no depth, no hand positions, before server overhaul):
 
 Server app: https://github.com/visor841/Kinect-in-Scratch/commit/9c9766182bf0bb1a2a87626da2fbc2e9d94bdcd1
 
