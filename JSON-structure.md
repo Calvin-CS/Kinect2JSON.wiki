@@ -1,5 +1,7 @@
 This page details the JSON that Kinect2JSON outputs.
 
+When no bodies are detected, the JSON looks like this: {"bodies":[]}
+
 
 
 ###Javascript Example:
