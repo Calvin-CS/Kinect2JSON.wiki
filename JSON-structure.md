@@ -29,6 +29,6 @@ Getting the x-coordinate of the head from the first body
 Getting the id of the second body
 
     jsonObject.bodies[1].id
-Getting the left handstate of the fourth body
+Getting the left handstate of the fifth body
 
     jsonObject.bodies[4].lhandstate
