@@ -11,7 +11,7 @@ The "id" object is the id of the body assigned to it [by the kinect](https://msd
 
 The "lhandstate" and "rhandstate" objects are numbers representing the [handstates of the body from 0-4](https://msdn.microsoft.com/en-us/library/windowspreview.kinect.handstate.aspx). Note: The Kinect v1 does not support handstates.
 
-The "joints" array contains the [26 joints the kinect tracks](https://msdn.microsoft.com/en-us/library/microsoft.kinect.jointtype.aspx). Note: The Kinect v1 does not support the "Shoulder Center", both Hand Tips, and both Thumb joints.
+The "joints" array contains the [26 joints the kinect tracks](https://msdn.microsoft.com/en-us/library/microsoft.kinect.jointtype.aspx). Note: The Kinect v1 does not support the "Spine Shoulder", both Hand Tips, and both Thumb joints.
 
 Each joint has four values, a "name" object, "x", "y", and "z" objects.
 
